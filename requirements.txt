@@ -1,0 +1,11 @@
+torch
+gradio
+numpy
+opencv-python-headless
+openai-whisper
+librosa
+mediapipe
+plotly
+moviepy
+transformers
+spacy
