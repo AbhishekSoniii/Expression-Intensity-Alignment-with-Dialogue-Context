@@ -40,3 +40,4 @@ test_cases/06_video.mp4 filter=lfs diff=lfs merge=lfs -text
 test_cases/04_video filter=lfs diff=lfs merge=lfs -text
 test_cases/05_video filter=lfs diff=lfs merge=lfs -text
 test_cases/04_video.mp4 filter=lfs diff=lfs merge=lfs -text
+test_cases/05_video.mp4 filter=lfs diff=lfs merge=lfs -text
